@@ -35,6 +35,7 @@ const Footer = () => {
               {[
                 { name: 'Home', href: '/' },
                 { name: 'About', href: '/about' },
+                { name: 'Gallery', href: '/gallery' },
                 { name: 'Details', href: '/details' },
                 { name: 'Contact', href: '/contact' }
               ].map((item) => (

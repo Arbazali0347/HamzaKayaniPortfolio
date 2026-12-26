@@ -7,6 +7,7 @@ import Footer from './components/Footer'
 import Contact from './pages/Contact'
 import ToScroller from './components/ToScroller'
 import CourseDetailsPage from './pages/CourseDetailsPage'
+import Gallery from './pages/Gallery'
 
 const App = () => {
   return (
@@ -16,6 +17,7 @@ const App = () => {
       <Routes>
         <Route path='/' element={<Home/>}/>
         <Route path='/about' element={<About/>}/>
+        <Route path='/gallery' element={<Gallery/>}/>
         <Route path='/contact' element={<Contact/>}/>
         <Route path='/details' element={<CourseDetailsPage/>}/>
       </Routes>
