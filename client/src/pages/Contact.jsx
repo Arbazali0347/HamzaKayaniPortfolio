@@ -4,8 +4,8 @@ import bannerImg from '../assets/HamzaHero.webp';
 
 const campuses = [
   {
-    id: "shahrah-e-faisal",
-    title: "SHAHRAH FAISAL CAMPUS",
+    id: "shah-faisal",
+    title: "SHAH FAISAL CAMPUS",
     subtitle: "V4MV+G22 Shah Faisal Town, Pakistan",
     address: "SHAH FAISAL CAMPUS",
     city: "Karachi, Pakistan",
