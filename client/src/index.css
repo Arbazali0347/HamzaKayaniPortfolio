@@ -6,8 +6,38 @@
   --guitar-red: #A10000; /* Subtle blood red for borders */
 }
 
-
 * {
   font-family: "Syne", sans-serif;
 }
 
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--guitar-red) var(--bg-dark);
+}
+
+/* Chromium, Safari, Edge */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #5c0000 0%, var(--guitar-red) 55%, #7a0000 100%);
+  border-radius: 999px;
+  border: 2px solid var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c40000;
+  box-shadow: 0 0 10px rgba(161, 0, 0, 0.55);
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--bg-dark);
+}

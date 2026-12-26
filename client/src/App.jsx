@@ -8,10 +8,13 @@ import Contact from './pages/Contact'
 import ToScroller from './components/ToScroller'
 import CourseDetailsPage from './pages/CourseDetailsPage'
 import Gallery from './pages/Gallery'
+import WelcomePreloader from './components/WelcomePreloader'
+import FloatingQuickConnect from './components/FloatingQuickConnect'
 
 const App = () => {
   return (
     <div>
+      <WelcomePreloader />
       <ToScroller/>
       <Navbar/>
       <Routes>
@@ -21,6 +24,7 @@ const App = () => {
         <Route path='/contact' element={<Contact/>}/>
         <Route path='/details' element={<CourseDetailsPage/>}/>
       </Routes>
+      <FloatingQuickConnect />
       <Footer/>
     </div>
   )
